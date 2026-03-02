@@ -1,0 +1,4 @@
+[10-Jul-2025 16:35:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function incluse() in /home/fhrs0te7gxyc/public_html/partsandcatalogue.com/windows.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/fhrs0te7gxyc/public_html/partsandcatalogue.com/windows.php on line 81
